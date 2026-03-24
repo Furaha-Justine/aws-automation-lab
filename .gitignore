@@ -1,0 +1,11 @@
+# Private keys (never commit)
+*.pem
+
+# Temporary/generated lab files
+policy.json
+welcome.txt
+versions.json
+
+# OS/editor files
+.DS_Store
+.vscode/
